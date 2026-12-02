@@ -37,6 +37,9 @@ import store
 from i18n import t
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+# Never let HTTP client INFO logs print request URLs — they embed the bot token.
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
 log = logging.getLogger("unimenu")
 
 TZ = ZoneInfo(config.TZ)

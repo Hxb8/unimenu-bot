@@ -1,9 +1,9 @@
-# منيو · UniMenu
+# UniMenu
 
 > A professional Telegram bot for booking campus meals — in Arabic, English and
 > French — with **same-day booking at any time** and **zero credential storage**.
 
-منيو مساعد ذكي يتيح لطلبة الجامعة حجز وجباتهم بسهولة، بواجهة عربية افتراضية،
+UniMenu مساعد ذكي يتيح لطلبة الجامعة حجز وجباتهم بسهولة، بواجهة عربية افتراضية،
 وبدون تخزين كلمة المرور أو الجلسة إطلاقاً.
 
 ---

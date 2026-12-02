@@ -43,7 +43,7 @@ SUPPORTED_LANGS = ("ar", "en", "fr")
 LANG_NAMES = {"ar": "العربية", "en": "English", "fr": "Français"}
 
 # --- branding ---------------------------------------------------------------
-BRAND = "منيو | UniMenu"
+BRAND = "UniMenu"
 SUPPORT_HINT = "@unimenu"
 
 # --- same-day bypass --------------------------------------------------------
