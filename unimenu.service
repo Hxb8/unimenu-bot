@@ -1,0 +1,19 @@
+[Unit]
+Description=unimenu Telegram meal-booking bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=hexbyte
+WorkingDirectory=/home/hexbyte/webetu/unimenu
+EnvironmentFile=/home/hexbyte/webetu/unimenu/.env
+ExecStart=/home/hexbyte/webetu/unimenu/.venv/bin/python /home/hexbyte/webetu/unimenu/bot.py
+Restart=on-failure
+RestartSec=5
+# hardening
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
